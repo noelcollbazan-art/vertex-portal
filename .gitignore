@@ -1,0 +1,96 @@
+# ============================================
+# PYTHON / DJANGO (Backend)
+# ============================================
+# Archivos compilados
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv
+
+# Base de datos SQLite (típica en Django)
+db.sqlite3
+db.sqlite3-journal
+*.sqlite3
+
+# Archivos de medios y estáticos generados
+/media/
+/staticfiles/
+/static_collected/
+
+# Logs
+*.log
+
+# Archivos de Django
+*.pot
+*.po
+
+# Migraciones (opcional, si no quieres versionarlas)
+# migrations/
+
+# ============================================
+# NODE.JS / NEXT.JS (Frontend)
+# ============================================
+dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Testing
+coverage/
+
+# Next.js
+.next/
+out/
+
+# Producción
+build/
+dist/
+
+# ============================================
+# ENTORNO Y SECRETOS (CRÍTICO)
+# ============================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.local
+*.pem
+*.key
+
+# ============================================
+# IDEs Y EDITORES
+# ============================================
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# ============================================
+# SISTEMA OPERATIVO
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ============================================
+# OTROS
+# ============================================
+*.bak
+*.tmp
+*.temp
+vercel.json.local

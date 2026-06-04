@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  background-color: #0f172a;
+  color-scheme: dark;
+}
+
+/* Scroll suave para navegación con anclas */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Quita el outline default y usa uno personalizado accesible */
+*:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}
+
+
